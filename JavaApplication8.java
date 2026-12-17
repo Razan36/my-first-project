@@ -1,0 +1,19 @@
+
+package javaapplication8;
+
+import java.util.Scanner;
+
+
+public class JavaApplication8 {
+
+    
+    public static void main(String[] args) {
+          Scanner s=new Scanner(System.in);
+        System.out.print("Enter temp in cels: ");
+        int temp=s.nextInt();
+        double feh=(temp* 1.8)+32;
+
+        System.out.println("Temp in F = "+feh);
+    }
+    
+}
